@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para ti</title>
+<link href="ccs.css" rel="stylesheet">
+
+</head>
+<body>
+
+  <!-- ======= ESCENA 1: PORTADA ======= -->
+  <section id="landing" class="scene">
+    <img src="../img/vang.png" class="bg landing-img" alt="La noche estrellada, pixel art, con Van Gogh pintando">
+    <div class="scrim"></div>
+    <div class="landing-content">
+      <div class="eyebrow">UNA NOCHE ESTRELLADA, PARA TI</div>
+      <h1 class="title">Bienvenida</h1>
+      <button class="enter-btn" id="enterBtn">Entrar</button>
+    </div>
+  </section>
+
+  <div id="warp"></div>
+
+  <!-- ======= ESCENA 2: LA CARTA (Frida) ======= -->
+  <section id="letterScene" class="scene">
+    <img src="../img/sobre cerrado.png" class="bg frida-img" id="fridaClosed" alt="Frida pintando junto a un sobre cerrado sobre la mesa">
+    <img src="../img/sobre abierto.png" class="bg frida-img" id="fridaOpen" alt="Frida pintando junto al sobre abierto sobre la mesa">
+    <div class="scrim"></div>
+    <button class="back-btn" id="backBtn">← Volver</button>
+    <button class="envelope-hotspot" id="envelopeHotspot" aria-label="Abrir el sobre"></button>
+    <div class="hint" id="envHint">Toca el sobre</div>
+  </section>
+
+  <!-- ======= LA CARTA ABIERTA ======= -->
+  <div id="letterCard">
+    <div class="card-inner">
+      <div class="card-title">Hola dianita</div>
+
+      <div class="card-body"><p><strong>Hola, Dianita:</strong></p>
+
+<p>
+    Primero que nada, ¡feliz cumpleaños!<br><br>
+    Hoy no es un día cualquiera; hoy celebramos el día en que llegó al mundo una persona maravillosa.
+    Me siento muy agradecido por tener la dicha de conocerte y de poder celebrar contigo un año más de vida.
+</p>
+
+<p>
+    Quiero que sepas que eres una de las personas que más admiro y respeto.
+    Desde que era pequeño siempre has estado presente de una u otra forma.
+    Tuve la fortuna de recibir tus clases en la iglesia, donde me enseñaste valores y me ayudaste a crecer como persona.
+    También fuiste mi maestra de natación, y gracias a tu paciencia, dedicación y esfuerzo aprendí mucho más que solo a nadar.
+</p>
+
+<p>
+    Con el paso de los años me he dado cuenta de que no cualquiera deja una huella tan bonita en la vida de los demás.
+    Tú lo has hecho conmigo.
+    Siempre te he visto como una persona amable, paciente, alegre y con un corazón enorme.
+    Eres alguien que inspira confianza y que, con su forma de ser, hace sentir bien a quienes tienen la fortuna de conocerte.
+</p>
+
+<p>
+    Gracias por cada enseñanza, por cada consejo y por el tiempo que dedicaste a mi crecimiento.
+    Tal vez no lo digo con frecuencia, pero valoro muchísimo todo lo que has hecho y el gran ejemplo que has sido para mí.
+</p>
+
+<p>
+    Deseo de todo corazón que Dios siga bendiciendo tu vida, que te conceda mucha salud, alegría y fortaleza para seguir compartiendo esa luz que llevas dentro.
+    Espero que este nuevo año esté lleno de momentos felices junto a las personas que más quieres y que todos tus sueños se sigan cumpliendo.
+</p>
+
+<p>
+    Gracias por ser una persona tan especial.
+    Ojalá nunca olvides el impacto tan positivo que has tenido en mi vida.
+</p>
+
+<p>
+    Con mucho cariño, respeto y admiración,<br><br>
+    <strong>Santiago</strong>
+</p></div>
+      <div class="card-sign">Con todo mi cariño.</div>
+      <button class="close-card" id="closeCard">CERRAR</button>
+    </div>
+  </div>
+
+  <audio id="song" src="../sonido/videoplayback.m4a" preload="auto" loop></audio>
+
+<script src="js.js"></script>
+</body>
+</html>
